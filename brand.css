@@ -31,5 +31,7 @@ footer{padding:12px 20px calc(12px + env(safe-area-inset-bottom));text-align:cen
 .heritage>strong{font-size:27px;letter-spacing:2px;color:var(--burgundy)}
 .heritage p{font-size:13px;line-height:1.6;margin:7px 0;color:#79513c}
 .heritage>span{font-size:10px;color:#79513c}
+.brand-shop-link{display:flex;align-items:center;justify-content:center;min-height:48px;margin:0 0 13px;padding:11px 12px;border:1px solid var(--burgundy);border-radius:14px;background:var(--cream);color:var(--burgundy);font-size:14px;line-height:1.5;font-weight:700;text-decoration:none;word-break:keep-all;touch-action:manipulation}
+.brand-shop-link:hover{background:#eac694}.brand-shop-link:focus-visible{outline:3px solid #ff9f43;outline-offset:3px}
 .result.won>img{height:110px;margin-top:8px}.result.won h2{font-size:30px;margin:8px 0}.result.won>p{font-size:13px;margin:7px 0}.result.won .final-score{font-size:34px;margin:6px 0 14px}
 @container(max-height:450px){.result.won>img{height:64px!important;margin:4px auto}.result.won h2{font-size:24px;margin:4px 0}.result.won>p{font-size:11px;margin:3px 0}.result.won .final-score{font-size:27px;margin:4px 0 8px}.heritage{padding:7px 8px;margin-bottom:10px}.heritage>strong{font-size:22px}.heritage p{font-size:11px;line-height:1.45;margin:4px 0}.heritage>span{font-size:9px}.result.won .primary{min-height:40px;font-size:14px}.result.won .secondary{margin-top:8px;font-size:12px}}
